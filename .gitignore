@@ -1,0 +1,31 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Secrets & Credentials (protects future work)
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+
+# Local Runtime Logs & Backups
+traffic_logs*.csv
+*.log
+
+# Python Caches & Checkpoints
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# VS Code & OS Clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Ignore large raw datasets except the 20-row sample file
+*.csv
+!test_samples.csv
